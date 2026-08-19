@@ -1,6 +1,10 @@
 // complete the given function
+function palindrome(str) {
+  // Remove non-alphanumeric characters and convert to lowercase
+  str = str.replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
 
-function palindrome(str){
+  // Check if the string is the same forward and backward
+  return str === str.split("").reverse().join("");
 
 }
 module.exports = palindrome
